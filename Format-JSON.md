@@ -16,8 +16,11 @@ serveur:
 ## codeCmd:
 ```
  0: commande bash
- 1-x: fonction définie en python
+ 1: fonction définie en python
 ``` 
+* On exécute d'abord les fonctions bash
+* Puis les fonctions définies (hors exctinction / reboot)
+* Enfin reboot / shutdown si demandé
 
 # Utilisation
 ## Nouvelle
