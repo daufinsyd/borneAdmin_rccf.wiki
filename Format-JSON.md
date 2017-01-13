@@ -20,6 +20,11 @@ serveur:
 ``` 
 
 # Utilisation
+## Nouvelle
+```
+rep = requests.post('http://127.0.0.1:8000/wthit/imbored', data=data)
+rep.json()[i]  # i = index
+```
 
 ```
 import json
