@@ -17,6 +17,7 @@ serveur:
 ```
  0: commande bash
  1: fonction définie en python
+ 2: setMaxVol
 ``` 
 * On exécute d'abord les fonctions bash
 * Puis les fonctions définies (hors exctinction / reboot)
