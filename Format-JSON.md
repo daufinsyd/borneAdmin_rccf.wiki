@@ -24,6 +24,7 @@ serveur:
 * Enfin reboot / shutdown si demandé
 
 ## Commandes prédéfinies
+valeurs de cmd si codeCmd est égal à 1
 ```
  1: update
  2: upgrade
